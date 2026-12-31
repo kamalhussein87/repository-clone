@@ -1,0 +1,4 @@
+whatsapp-bridge/store/
+*.db
+claude_desktop_config.json
+whatsapp.log
